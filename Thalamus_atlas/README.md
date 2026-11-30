@@ -14,7 +14,7 @@ Landing repository for the downstream analyses of the multi-cohort thalamus sing
 ## Workflow
 
 ### <ins>Differential cell type proportion</ins>  
-![screenshot](images/cell_type_proportion_workflow.png)
+![screenshot](images/cell_type_proportion.png)
 
 ### <ins>Pseudobulked differential gene expression</ins>
 ![screenshot](images/RUVseq.png)
