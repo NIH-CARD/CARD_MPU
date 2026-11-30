@@ -22,6 +22,12 @@ Landing repository for the downstream analyses of the multi-cohort thalamus sing
 ### <ins>Cell cell communicaiton</ins>
 ![screenshot](images/cell_cell_communication.png)
 
+### <ins>*STMN2* cryptic exon detection</ins>
+![screenshot](images/ce.png)
+
+### <ins>Spatial transcriptomics</ins>
+![screenshot](images/visium.png)
+
 ## Inputs and outputs at a glance
 
 | Module | Inputs | Outputs |
